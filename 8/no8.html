@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Belajar HTML - Gambar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    figure {
+      margin: 20px 0;
+      border: 1px solid #ccc;
+      padding: 10px;
+      display: inline-block;
+    }
+    figcaption {
+      text-align: center;
+      font-style: italic;
+      margin-top: 5px;
+    }
+    pre {
+      background: #f5f5f5;
+      padding: 10px;
+      border-left: 4px solid #ccc;
+      overflow-x: auto;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Belajar HTML – Gambar</h1>
+
+  <h2>1. Menampilkan Gambar</h2>
+  <p>
+    Untuk menampilkan gambar gunakan tag <code>&lt;img&gt;</code> dengan atribut <code>src</code>.
+  </p>
+  <img src="c:\Users\ANDRA\Downloads\WhatsApp Image 2025-08-28 at 09.10.21.jpeg" alt="Contoh Sawah" />
+  <pre>
+&lt;img src="sawah.jpg" /&gt;
+&lt;img src="images/sawah.jpg" /&gt;
+&lt;img src="https://contoh.com/gambar.jpg" /&gt;
+  </pre>
+
+  <h2>2. Atribut Alt, Width, Height, dan Style</h2>
+  <p>Menambahkan teks alternatif, ukuran, dan gaya.</p>
+  <img src="https://via.placeholder.com/300x200" alt="Sawah Hijau" width="300" height="200" style="border:2px solid black;" />
+  <pre>
+&lt;img src="sawah.jpg" alt="Sawah" width="300" height="200" /&gt;
+&lt;img src="sawah.jpg" alt="Sawah Indah" style="border: 2px solid black;" /&gt;
+  </pre>
+
+  <h2>3. Gambar sebagai Link</h2>
+  <a href="https://www.petanikode.cc:\Users\ANDRA\Downloads\WhatsApp Image 2025-08-28 at 09.10.21.jpegm" target="_blank">
+    <img src="c:\Users\ANDRA\Downloads\WhatsApp Image 2025-08-28 at 09.10.21.jpeg" alt="Logo Petani Kode" />
+  </a>
+  <pre>
+&lt;a href="https://www.petanikode.com"&gt;
+  &lt;img src="logo.png" alt="Logo Petani Kode" width="100" /&gt;
+&lt;/a&gt;
+  </pre>
+
+  <h2>4. Figure dan Figcaption</h2>
+  <figure>
+    <img src="wa.jpeg"Pemandangan Sawah" />
+    <figcaption>Landscape sawah dan langit</figcaption>
+  </figure>
+  <pre>

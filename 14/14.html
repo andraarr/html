@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Belajar Audio di HTML Lengkap</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h2 { margin-top: 40px; color: #333; }
+    audio { display: block; margin: 10px 0; max-width: 100%; }
+    .note { font-size: 0.9em; color: #555; margin-top: -10px; }
+    pre { background: #f4f4f4; padding: 10px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>Belajar Audio di HTML</h1>
+
+  <!-- 1. Contoh Audio Dasar -->
+  <h2>1. Contoh Dasar</h2>
+  <pre><code>&lt;audio controls&gt;
+  &lt;source src="Ngoni.mp3" type="audio/mpeg"&gt;
+  Browsermu tidak mendukung tag audio, upgrade donk!
+&lt;/audio&gt;</code></pre>
+  <audio controls>
+    <source src="Ngoni.mp3" type="audio/mpeg">
+    Browsermu tidak mendukung tag audio, upgrade donk!
+  </audio>
+
+  <!-- 2. Audio dari Folder atau URL -->
+  <h2>2. Audio via Path atau URL</h2>
+  <p class="note">Contoh jika file berada di folder lain atau dari server online:</p>
+  <pre><code>&lt;audio controls&gt;
+  &lt;source src="audio/Ngoni.mp3" type="audio/mpeg"&gt;
+  &lt;/audio&gt;
+
+&lt;audio controls&gt;
+  &lt;source src="https://github.com/.../Ngoni.mp3" type="audio/mpeg"&gt;
+  &lt;/audio&gt;</code></pre>
+  <audio controls>
+    <source src="audio/Ngoni.mp3" type="audio/mpeg">
+  </audio>
+  <audio controls>
+    <source src="https://github.com/petanikode/belajar-html/raw/master/audio/Ngoni.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 3. Format Audio yang Didukung -->
+  <h2>3. Format Audio Umum</h2>
+  <ul>
+    <li>WAV – <code>audio/wav</code></li>
+    <li>MP3 – <code>audio/mpeg</code></li>
+    <li>AAC (MP4/M4A) – <code>audio/mp4</code>, <code>audio/aac</code>, dll.</li>
+    <li>OGG / WebM (Vorbis / Opus) – <code>audio/ogg</code>, <code>audio/webm</code></li>
+    <li>FLAC – <code>audio/flac</code> / <code>audio/ogg</code></li>
+  </ul>
+  <p class="note">Format yang umum digunakan adalah MP3 / M4A karena efisiensi ukuran file; FLAC untuk kualitas tinggi tetapi berukuran lebih besar.</p>
+
+  <!-- 4. Atribut Umum untuk <audio> -->
+  <h2>4. Atribut Umum pada &lt;audio&gt;</h2>
+  <ul>
+    <li><code>controls</code> – Menampilkan kontrol pemutar (play, pause, volume).</li>
+    <li><code>autoplay</code> – Memutar otomatis saat halaman terbuka (meskipun terkadang dibatasi browser).</li>
+    <li><code>loop</code> – Memutar ulang secara otomatis setelah selesai.</li>
+    <li><code>muted</code> – Memulai audio dalam keadaan bisu.</li>
+    <li><code>preload</code> – Mengatur bagaimana browser memuat file (nilai: <em>none</em>, <em>metadata</em>, <em>auto</em>).</li>
+  </ul>
+
+  <!-- 5. Contoh dengan Berbagai Atribut -->
+  <h2>5. Contoh dengan Atribut Tambahan</h2>
+  <pre><code>&lt;audio controls autoplay loop muted preload="metadata"&gt;
+  &lt;source src="Ngoni.mp3" type="audio/mpeg"&gt;
+  &lt;/audio&gt;</code></pre>
+  <audio controls autoplay loop muted preload="metadata">
+    <source src="Ngoni.mp3" type="audio/mpeg">
+  </audio>
+</body>
+</html>

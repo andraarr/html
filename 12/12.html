@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Elemen Semantik di HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        header, nav, article, aside, section, footer {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: #007BFF;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        article h2 {
+            margin-top: 0;
+        }
+        aside {
+            font-size: 0.9em;
+            color: #555;
+        }
+        time {
+            font-style: italic;
+            color: #333;
+        }
+        figure {
+            margin: 10px 0;
+        }
+        figcaption {
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+        }
+        details {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Belajar Elemen Semantik di HTML</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Artikel: Mengapa HTML Semantik Penting?</h2>
+            <p>Elemen semantik seperti <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;article&gt;</code>, dan sebagainya membantu membuat kode HTML lebih mudah dibaca oleh manusia dan mesin. Mereka juga meningkatkan SEO dan aksesibilitas. </p>
+            <p><mark>Tag <code>&lt;mark&gt;</code> digunakan untuk menandai potongan teks penting.</mark></p>
+        </article>
+
+        <section>
+            <h2>Menemukan Struktur dengan Semantik</h2>
+            <p>Alih-alih menggunakan banyak <code>&lt;div&gt;</code> dengan class atau id untuk layout, sebaiknya gunakan elemen semantik seperti <code>&lt;section&gt;</code>, <code>&lt;aside&gt;</code>, atau <code>&lt;footer&gt;</code>. Ini membuat struktur halaman lebih jelas dan konsisten.</p>
+        </section>
+
+        <aside>
+            <h3>Catatan Tambahan</h3>
+            <p>Elemen semantik membantu mesin pencari dan teknologi bantu (seperti screen reader) memahami hierarki dan makna konten halaman.</p>
+        </aside>
+        
+        <article>
+            <h2>Contoh Penggunaan <code>&lt;time&gt;</code> dan <code>&lt;figure&gt;</code></h2>
+            <p>Penulis: Webmaster | Dipublikasikan pada <time datetime="2025-09-03">3 September 2025</time></p>
+            <figure>
+                <img src="https://via.placeholder.com/600x200" alt="Contoh Gambar Semantik" style="width:100%;max-width:600px;">
+                <figcaption>Contoh gambar dengan elemen <code>&lt;figure&gt;</code> dan <code>&lt;figcaption&gt;</code>.</figcaption>
+            </figure>
+        </article>
+
+        <details>
+            <summary>Info Tambahan</summary>
+            <p>Tag <code>&lt;details&gt;</code> dan <code>&lt;summary&gt;</code> bisa dipakai untuk membuat konten yang dapat diperluas/diciutkan.</p>
+        </details>
+    </main>
+
+    <footer>
+        &copy; 2025 – Petani Kode | Dipelajari dengan elemen semantik
+    </footer>
+
+</body>
+</html>

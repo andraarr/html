@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Form HTML Lengkap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            margin-top: 40px;
+            color: #333;
+        }
+        form {
+            margin-bottom: 30px;
+        }
+        fieldset {
+            border: 1px solid #777;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 5px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-bottom: 8px;
+        }
+        input, select, textarea {
+            padding: 5px;
+            width: calc(100% - 130px);
+            margin-bottom: 10px;
+        }
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+        .form-row {
+            margin-bottom: 10px;
+        }
+        .form-row-inline label {
+            width: auto;
+            display: inline;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Belajar Form HTML</h1>
+
+    <!-- Form Login -->
+    <h2>1. Form Login</h2>
+    <form action="login.php" method="POST">
+        <fieldset>
+            <legend>Login</legend>
+            <div class="form-row">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="username..." />
+            </div>
+            <div class="form-row">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="password..." />
+            </div>
+            <div class="form-row">
+                <label></label>
+                <label><input type="checkbox" name="remember" value="remember" /> Remember me</label>
+            </div>
+            <div class="form-row">
+                <label></label>
+                <input type="submit" name="submit" value="Login" />
+            </div>
+        </fieldset>
+    </form>
+
+    <!-- Form Contact -->
+    <h2>2. Form Contact</h2>
+    <form action="contact.php" method="POST">
+        <fieldset>
+            <legend>Contact</legend>
+            <div class="form-row">
+                <label for="contact-name">Name:</label>
+                <input type="text" id="contact-name" name="name" placeholder="your name..." />
+            </div>
+            <div class="form-row">
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" placeholder="subject..." />
+            </div>
+            <div class="form-row">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="your email..." />
+            </div>
+            <div class="form-row">
+                <label></label>
+                <input type="submit" name="submit" value="Send" />
+            </div>
+        </fieldset>
+    </form>
+
+    <!-- Form Registrasi -->
+    <h2>3. Form Registrasi</h2>
+    <form action="registrasi.php" method="POST">
+        <fieldset>
+            <legend>Registrasi</legend>
+            <div class="form-row">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" placeholder="Nama lengkap..." />
+            </div>
+            <div class="form-row">
+                <label for="reg-username">Username:</label>
+                <input type="text" id="reg-username" name="username" placeholder="Username..." />
+            </div>
+            <div class="form-row">
+                <label for="reg-email">Email:</label>
+                <input type="email" id="reg-email" name="email" placeholder="Your email..." />
+            </div>
+            <div class="form-row">
+                <label for="reg-password">Password:</label>
+                <input type="password" id="reg-password" name="password" placeholder="Password..." />
+            </div>
+            <div class="form-row">
+                <label>Jenis kelamin:</label>
+                <div class="form-row-inline">
+                    <label><input type="radio" name="jenis_kelamin" value="laki-laki" /> Laki-laki</label>
+                    <label><input type="radio" name="jenis_kelamin" value="perempuan" /> Perempuan</label>
+                </div>
+            </div>
+            <div class="form-row">
+                <label for="agama">Agama:</label>
+                <select id="agama" name="agama">
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label for="biografi">Biografi:</label>
+                <textarea id="biografi" name="biografi" placeholder="Tulis sedikit tentang dirimu..."></textarea>
+            </div>
+            <div class="form-row">
+                <label></label>
+                <input type="submit" name="submit" value="Daftar" />
+            </div>
+        </fieldset>
+    </form>
+
+    <!-- Form Tingkat Lanjut -->
+    <h2>4. Form Tingkat Lanjut</h2>
+    <form action="advanced.php" method="POST">
+        <fieldset>
+            <legend>Form Tingkat Lanjut</legend>
+            <div class="form-row">
+                <label for="website">Alamat Web:</label>
+                <input type="url" id="website" name="website" placeholder="Masukan URL Web..." />
+            </div>
+            <div class="form-row">
+                <label for="tanggal">Tanggal Lahir:</label>
+                <input type="date" id=

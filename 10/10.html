@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Tabel HTML Lengkap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            margin-top: 40px;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Belajar Tabel HTML</h1>
+
+    <!-- Contoh 1: Tabel dasar -->
+    <h2>1. Tabel Dasar</h2>
+    <table>
+        <tr>
+            <td>Baris 1 Kolom 1</td>
+            <td>Baris 1 Kolom 2</td>
+        </tr>
+        <tr>
+            <td>Baris 2 Kolom 1</td>
+            <td>Baris 2 Kolom 2</td>
+        </tr>
+    </table>
+
+    <!-- Contoh 2: Tabel dengan border -->
+    <h2>2. Tabel dengan Border</h2>
+    <table border="1">
+        <tr>
+            <td>Baris 1 Kolom 1</td>
+            <td>Baris 1 Kolom 2</td>
+        </tr>
+        <tr>
+            <td>Baris 2 Kolom 1</td>
+            <td>Baris 2 Kolom 2</td>
+        </tr>
+    </table>
+
+    <!-- Contoh 3: Tabel dengan Cellpadding -->
+    <h2>3. Tabel dengan Cellpadding</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>Baris 1 Kolom 1</td>
+            <td>Baris 1 Kolom 2</td>
+        </tr>
+        <tr>
+            <td>Baris 2 Kolom 1</td>
+            <td>Baris 2 Kolom 2</td>
+        </tr>
+    </table>
+
+    <!-- Contoh 4: Tabel Lengkap dengan Thead, Tbody, Th -->
+    <h2>4. Tabel Lengkap dengan Header</h2>
+    <table border="1" cellpadding="8">
+        <caption>Daftar Peserta</caption>
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Nama</th>
+                <th>Asal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ani</td>
+                <td>Jakarta</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Budi</td>
+                <td>Bandung</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Citra</td>
+                <td>Surabaya</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Total Peserta: 3 Orang</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

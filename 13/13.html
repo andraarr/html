@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Belajar Video di HTML Lengkap</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    h2 { margin-top: 40px; color: #333; }
+    video, iframe { max-width: 100%; display: block; margin: 10px 0; }
+    .note { font-size: 0.9em; color: #555; margin-top: -10px; }
+  </style>
+</head>
+<body>
+  <h1>Belajar Video di HTML</h1>
+
+  <!-- Video Dasar -->
+  <h2>1. Video Lokal dengan &lt;video&gt;</h2>
+  <video controls width="560">
+    <source src="cat-herd.webm" type="video/webm">
+    <source src="cat-herd.mp4" type="video/mp4">
+    Browsermu tidak mendukung tag video.
+  </video>
+
+  <!-- Video mirip GIF -->
+  <h2>2. Video Mirip Animasi GIF</h2>
+  <p class="note">Menggunakan autoplay, loop, muted, playsinline.</p>
+  <video autoplay loop muted playsinline width="400">
+    <source src="cat-herd.webm" type="video/webm">
+    <source src="cat-herd.mp4" type="video/mp4">
+  </video>
+
+  <!-- Video dengan Poster -->
+  <h2>3. Video dengan Poster (Thumbnail)</h2>
+  <video controls width="560" poster="poster.jpg">
+    <source src="cat-herd.mp4" type="video/mp4">
+    Browsermu tidak mendukung tag video.
+  </video>
+
+  <!-- Video dengan Subtitle -->
+  <h2>4. Video dengan Subtitle (WebVTT)</h2>
+  <video controls width="560">
+    <source src="cat-herd.webm" type="video/webm">
+    <source src="cat-herd.mp4" type="video/mp4">
+    <track src="cat-herd-id.vtt" kind="subtitles" srclang="id" label="Indonesia">
+    Browsermu tidak mendukung tag video.
+  </video>
+  <p class="note">Catatan: Subtitle (.vtt) hanya berjalan jika dijalankan lewat server (http/https), bukan file lokal.</p>
+
+  <!-- Embed YouTube -->
+  <h2>5. Embed Video dari YouTube</h2>
+  <iframe width="560" height="315" 
+          src="https://www.youtube.com/embed/N7iY-jNWeFc" 
+          frameborder="0" 
+          allowfullscreen>
+  </iframe>
+
+</body>
+</html>
